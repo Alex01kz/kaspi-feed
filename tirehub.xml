@@ -4186,7 +4186,7 @@
         <availability available="yes" storeId="PP1" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>140000</price>
+      <price>138000</price>
     </offer>
     <offer sku="206928">
       <model>Tri-Ace Snow White 2 275/40 R22 107H шип</model>
@@ -52147,7 +52147,7 @@
         <availability available="yes" storeId="PP1" stockCount="6"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>19200</price>
+      <price>18200</price>
     </offer>
     <offer sku="Фильтр топливный 77024-33090">
       <model>Топливный насос Cowtotal 77024-33090</model>
