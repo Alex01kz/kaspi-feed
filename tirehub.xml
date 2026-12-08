@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-07" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-08" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>TIRE HUB</company>
   <merchantid>30491341</merchantid>
   <offers>
@@ -241,10 +241,10 @@
       <model>Continental WinterContact TS 870 P 285/40 R23 111V</model>
       <brand>continental</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>315375</price>
+      <price>438625</price>
     </offer>
     <offer sku="205392">
       <model>Goodyear EAGLE F1 Asymmetric 6 325/35 R23 115Y</model>
@@ -367,7 +367,7 @@
       <model>Michelin Pilot Super Sport 315/25 R23 102Y</model>
       <brand>michelin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>529375</price>
@@ -403,7 +403,7 @@
       <model>Michelin X-Ice North 4 SUV 285/40 R23 111H XL шип</model>
       <brand>michelin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>541750</price>
@@ -610,7 +610,7 @@
       <model>Yokohama BluEarth Winter V906 275/35 R23 104V</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="6"/>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>335500</price>
@@ -1028,6 +1028,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>84855</price>
+    </offer>
+    <offer sku="204800">
+      <model>Arivo ICE CLAW ARW7 275/50 R22 115T шип</model>
+      <brand>arivo</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>98497</price>
     </offer>
     <offer sku="202294">
       <model>Arivo ICE CLAW ARW7 285/40 R22 110T XL шип</model>
@@ -1933,10 +1942,10 @@
       <model>Goodyear UltraGrip Performance + SUV 275/40 R22 108V</model>
       <brand>goodyear</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="16" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>189660</price>
+      <price>336028</price>
     </offer>
     <offer sku="205473">
       <model>Goodyear UltraGrip Performance 3 255/45 R22 107V</model>
@@ -2356,7 +2365,7 @@
       <model>Hankook Winter I*Cept evo3 W330 315/35 R22 111V</model>
       <brand>hankook</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>294250</price>
@@ -2662,10 +2671,10 @@
       <model>Ikon Autograph Snow 5 SUV 285/40 R22 110T</model>
       <brand>ikon-tyres</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>199520</price>
+      <price>335500</price>
     </offer>
     <offer sku="200777">
       <model>Ikon Autograph Snow 5 SUV 285/45 R22 114T XL</model>
@@ -3022,7 +3031,7 @@
       <model>Michelin Pilot Sport 4S 265/35 R22 102Y</model>
       <brand>michelin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>385000</price>
@@ -3135,6 +3144,15 @@
       </availabilities>
       <price>304935</price>
     </offer>
+    <offer sku="207690">
+      <model>Michelin X-Ice North 4 275/50 R22 115T XL шип</model>
+      <brand>michelin</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>266000</price>
+    </offer>
     <offer sku="202660">
       <model>Michelin X-Ice North 4 SUV 255/40 R22 103T шип</model>
       <brand>michelin</brand>
@@ -3223,7 +3241,7 @@
         <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>418000</price>
+      <price>393250</price>
     </offer>
     <offer sku="202213">
       <model>Michelin X-Ice North 4 SUV 315/35 R22 111T</model>
@@ -3232,7 +3250,7 @@
         <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>574750</price>
+      <price>533500</price>
     </offer>
     <offer sku="204910">
       <model>Michelin X-Ice North 4 SUV 325/35 R22 114H</model>
@@ -3241,7 +3259,7 @@
         <availability available="yes" storeId="PP1" preOrder="6" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>682000</price>
+      <price>624250</price>
     </offer>
     <offer sku="202214">
       <model>Michelin X-Ice Snow + 265/50 R22 112H XL</model>
@@ -3313,7 +3331,7 @@
         <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>384175</price>
+      <price>364375</price>
     </offer>
     <offer sku="201435">
       <model>Michelin X-ice Snow SUV 265/50 R22 112H</model>
@@ -3769,7 +3787,7 @@
       <model>Pirelli Scorpion Winter 275/40 R22 107V XL</model>
       <brand>pirelli</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="13" stockCount="5"/>
+        <availability available="yes" storeId="PP1" preOrder="16" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>424435</price>
@@ -3778,7 +3796,7 @@
       <model>Pirelli Scorpion Winter 285/45 R22 114V</model>
       <brand>pirelli</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>352000</price>
@@ -3809,6 +3827,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>97900</price>
+    </offer>
+    <offer sku="208250">
+      <model>Roadcruza RA1100 275/50 R22 119/116S</model>
+      <brand>roadcruza</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>172150</price>
     </offer>
     <offer sku="208076">
       <model>Roadcruza RA1100 285/45 R22 117/114S</model>
@@ -4071,14 +4098,32 @@
       </availabilities>
       <price>76474</price>
     </offer>
+    <offer sku="207692">
+      <model>Torque TQ023 285/45 R22 114T XL шип</model>
+      <brand>torque</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="3"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>71156</price>
+    </offer>
     <offer sku="201850">
       <model>Toyo Observe GSi6 285/45 R22 114H</model>
       <brand>toyo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>209960</price>
+    </offer>
+    <offer sku="207704">
+      <model>Toyo Observe Ice-Freezer 285/45 R22 114T шип</model>
+      <brand>toyo</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="7"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>200600</price>
     </offer>
     <offer sku="207120">
       <model>Toyo Open Country HT II 265/50 R22 112V</model>
@@ -4115,6 +4160,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>152395</price>
+    </offer>
+    <offer sku="207707">
+      <model>Tracmax X-Privilo S500 315/35 R22 111H XL шип</model>
+      <brand>tracmax</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>108500</price>
     </offer>
     <offer sku="205866">
       <model>Trazano SA57 265/40 R22 106V</model>
@@ -5002,10 +5056,10 @@
       <model>Aplus A703 265/45 R21 108T шип</model>
       <brand>aplus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>76647</price>
+      <price>65491</price>
     </offer>
     <offer sku="202279">
       <model>Arivo ICE CLAW ARW7 255/40 R21 шип</model>
@@ -5671,7 +5725,7 @@
         <availability available="yes" storeId="PP1" preOrder="11" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>438625</price>
+      <price>352000</price>
     </offer>
     <offer sku="202742">
       <model>Continental ContiWinterContact TS 860 S 255/45 R21 106V NE0</model>
@@ -5716,7 +5770,7 @@
         <availability available="yes" storeId="PP1" preOrder="11" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>541750</price>
+      <price>492250</price>
     </offer>
     <offer sku="202460">
       <model>Continental ContiWinterContact TS 860 S 285/40 R21 109V NE0</model>
@@ -6217,10 +6271,10 @@
       <model>Continental VikingContact 8 265/40 R21 105H XL</model>
       <brand>continental</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>240265</price>
+      <price>335500</price>
     </offer>
     <offer sku="202110">
       <model>Continental VikingContact 8 275/40 R21 107T</model>
@@ -6235,10 +6289,10 @@
       <model>Continental VikingContact 8 285/35 R21 105H</model>
       <brand>continental</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>256650</price>
+      <price>335500</price>
     </offer>
     <offer sku="202114">
       <model>Continental VikingContact 8 295/35 R21 107H</model>
@@ -6293,6 +6347,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>335500</price>
+    </offer>
+    <offer sku="207657">
+      <model>Continental WinterContact 8 S 265/45 R21 108V</model>
+      <brand>continental</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>187320</price>
     </offer>
     <offer sku="200530">
       <model>Continental WinterContact 8 S 275/35 R21 103W</model>
@@ -6460,7 +6523,7 @@
       <model>DoubleStar DW02 265/45 R21 108T</model>
       <brand>doublestar</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="16" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="13" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>91300</price>
@@ -6469,7 +6532,7 @@
       <model>DoubleStar DW02 275/45 R21 110T</model>
       <brand>doublestar</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="13" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="16" stockCount="6"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>101596</price>
@@ -6751,7 +6814,7 @@
         <availability available="yes" storeId="PP1" preOrder="11" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>253000</price>
+      <price>232375</price>
     </offer>
     <offer sku="202535">
       <model>Goodyear Eagle F1 SuperSport 255/35 R21 98Y</model>
@@ -6829,7 +6892,7 @@
       <model>Goodyear UltraGrip Performance 3 255/45 R21 106V</model>
       <brand>goodyear</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="7" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>204885</price>
@@ -6847,10 +6910,10 @@
       <model>Goodyear UltraGrip Performance 3 275/35 R21 103V</model>
       <brand>goodyear</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="9" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>217355</price>
+      <price>200620</price>
     </offer>
     <offer sku="202927">
       <model>Goodyear UltraGrip Performance 3 275/45 R21 110V</model>
@@ -6859,7 +6922,7 @@
         <availability available="yes" storeId="PP1" preOrder="11" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>314875</price>
+      <price>294250</price>
     </offer>
     <offer sku="202706">
       <model>Goodyear UltraGrip Performance 3 285/30 R21 100V EV</model>
@@ -6886,7 +6949,7 @@
         <availability available="yes" storeId="PP1" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>222880</price>
+      <price>217560</price>
     </offer>
     <offer sku="202928">
       <model>Goodyear UltraGrip Performance 3 315/40 R21 115V</model>
@@ -6895,7 +6958,16 @@
         <availability available="yes" storeId="PP1" preOrder="11" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>335500</price>
+      <price>294250</price>
+    </offer>
+    <offer sku="207646">
+      <model>Goodyear UltraGrip Performance Gen-1 SUV 245/45 R21 104V</model>
+      <brand>goodyear</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="2"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>141400</price>
     </offer>
     <offer sku="206968">
       <model>Goodyear UltraGrip Performance Plus 255/40 R21 102T</model>
@@ -7855,10 +7927,10 @@
       <model>Ikon Autograph Ice 10 SUV 275/40 R21 107T шип</model>
       <brand>ikon-tyres</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>184730</price>
+      <price>238562</price>
     </offer>
     <offer sku="202169">
       <model>Ikon Autograph Ice 10 SUV 275/45 R21 110T шип</model>
@@ -7900,7 +7972,7 @@
       <model>Ikon Autograph Ice 10 SUV 295/35 R21 107T шип</model>
       <brand>ikon-tyres</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>167765</price>
@@ -8044,7 +8116,7 @@
       <model>Ikon Autograph Snow 3 SUV 275/45 R21 110T XL</model>
       <brand>ikon-tyres</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="6"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>150500</price>
@@ -8107,10 +8179,10 @@
       <model>Ikon Autograph Snow 5 SUV 255/40 R21 102T</model>
       <brand>ikon-tyres</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>211750</price>
+      <price>166243</price>
     </offer>
     <offer sku="202185">
       <model>Ikon Autograph Snow 5 SUV 265/40 R21 105T</model>
@@ -8440,7 +8512,7 @@
       <model>Landsail ICE STAR IS37 275/50 R21 113T шип</model>
       <brand>landsail</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="16" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="13" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>128178</price>
@@ -8674,7 +8746,7 @@
       <model>Michelin Pilot ALPIN 5 305/35 R21 104V</model>
       <brand>michelin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>321900</price>
@@ -8785,7 +8857,7 @@
         <availability available="yes" storeId="PP1" preOrder="11" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>830500</price>
+      <price>748000</price>
     </offer>
     <offer sku="202516">
       <model>Michelin Pilot Alpin 5 SUV 255/40 R21 102V</model>
@@ -9460,7 +9532,7 @@
         <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>354475</price>
+      <price>334675</price>
     </offer>
     <offer sku="203977">
       <model>Michelin X-Ice North 4 SUV 255/45 R21 106H шип</model>
@@ -9505,7 +9577,7 @@
         <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>397375</price>
+      <price>383350</price>
     </offer>
     <offer sku="203808">
       <model>Michelin X-Ice North 4 SUV 275/50 R21 113T шип</model>
@@ -9776,6 +9848,33 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>243562</price>
+    </offer>
+    <offer sku="207656">
+      <model>Nokian Finland Hakkapeliitta 01 SILENTDRIVE 265/45 R21 108T XL шип</model>
+      <brand>nokian</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>224980</price>
+    </offer>
+    <offer sku="207708">
+      <model>Nokian Finland Hakkapeliitta 10 SUV 315/40 R21 115T XL шип</model>
+      <brand>nokian</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>280280</price>
+    </offer>
+    <offer sku="207709">
+      <model>Nokian Finland Hakkapeliitta R5 SUV 315/40 R21 115T XL</model>
+      <brand>nokian</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>260960</price>
     </offer>
     <offer sku="204550">
       <model>Nokian Hakka Black 2 SUV 275/45 R21 110Y</model>
@@ -10105,10 +10204,10 @@
       <model>Pirelli Scorpion Ice Zero2 275/45 R21 110H шип</model>
       <brand>pirelli</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>211680</price>
+      <price>196280</price>
     </offer>
     <offer sku="208100">
       <model>Pirelli Scorpion Verde 295/40 R21 111Y XL</model>
@@ -10402,7 +10501,7 @@
       <model>Rotalla SETULA W RACE S500 275/50 R21 113H шип</model>
       <brand>rotalla</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="7"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>101272</price>
@@ -10596,14 +10695,32 @@
       </availabilities>
       <price>225569</price>
     </offer>
+    <offer sku="207689">
+      <model>Toyo Observe Ice-Freezer SUV 275/50 R21 113T XL шип</model>
+      <brand>toyo</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>150360</price>
+    </offer>
     <offer sku="208057">
       <model>Toyo Open Country HT II 275/50 R21 113V</model>
       <brand>toyo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="2"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>138044</price>
+    </offer>
+    <offer sku="207706">
+      <model>Tracmax X-Privilo S500 315/35 R21 111H XL шип</model>
+      <brand>tracmax</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>104860</price>
     </offer>
     <offer sku="201871">
       <model>Transmate Ice Knight 245/45 R21 104T</model>
@@ -10631,6 +10748,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>106562</price>
+    </offer>
+    <offer sku="203106">
+      <model>Tri-Ace Snow White II 295/35 R21 107H шип</model>
+      <brand>tri-ace</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>198730</price>
     </offer>
     <offer sku="206959">
       <model>Triangle TH202 EffeXSport 255/40 R21 102Y</model>
@@ -11005,10 +11131,10 @@
       <model>Yokohama Ice Guard IG65 275/50 R21 113T шип</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="6"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>178350</price>
+      <price>163520</price>
     </offer>
     <offer sku="201994">
       <model>Yokohama Ice Guard IG65 295/40 R21 111T шип</model>
@@ -11077,7 +11203,7 @@
       <model>Yokohama iceGUARD iG65 275/45 R21 110T XL шип</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>178420</price>
@@ -11086,19 +11212,19 @@
       <model>Yokohama iceGUARD iG65 315/40 R21 111T шип</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="2"/>
+        <availability available="yes" storeId="PP1" preOrder="16" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>212196</price>
+      <price>292748</price>
     </offer>
     <offer sku="202029">
       <model>Yokohama iceGuard Stud iG55 265/45 R21 104T шип</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>153020</price>
+      <price>169940</price>
     </offer>
     <offer sku="202244">
       <model>Yokohama iceGuard Stud iG65 285/40 R21 109T шип</model>
@@ -11509,10 +11635,10 @@
       <model>Arivo ICE CLAW ARW7 245/45 R20 103T</model>
       <brand>arivo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>69249</price>
+      <price>64913</price>
     </offer>
     <offer sku="202271">
       <model>Arivo ICE CLAW ARW7 245/45 R20 103T XL шип</model>
@@ -11541,11 +11667,20 @@
       </availabilities>
       <price>109582</price>
     </offer>
+    <offer sku="204801">
+      <model>Arivo ICE CLAW ARW7 255/55 R20 110T</model>
+      <brand>arivo</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>78786</price>
+    </offer>
     <offer sku="202274">
       <model>Arivo ICE CLAW ARW7 255/55 R20 110T XL шип</model>
       <brand>arivo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>78786</price>
@@ -11806,7 +11941,7 @@
       <model>BFGoodrich ALL-TERRAIN TA KO2 265/60 R20 121S</model>
       <brand>bfgoodrich</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="7" stockCount="2"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>327410</price>
@@ -12049,7 +12184,7 @@
       <model>Bridgestone BLIZZAK DM-V3 265/50 R20 107T</model>
       <brand>bridgestone</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="5"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>156310</price>
@@ -12112,7 +12247,7 @@
       <model>Bridgestone BLIZZAK SPIKE 3 275/45 R20 110T шип</model>
       <brand>bridgestone</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>186060</price>
@@ -13012,7 +13147,7 @@
       <model>Continental IceContact 3 235/50 R20 104T шип</model>
       <brand>continental</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="1"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>201985</price>
@@ -13390,7 +13525,7 @@
       <model>Continental VikingContact 8 245/45 R20 103T</model>
       <brand>continental</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="6"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>209440</price>
@@ -13966,7 +14101,7 @@
       <model>DoubleStar DW02 245/40 R20 99T</model>
       <brand>doublestar</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="13" stockCount="7"/>
+        <availability available="yes" storeId="PP1" preOrder="16" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>86300</price>
@@ -13993,7 +14128,7 @@
       <model>DoubleStar DW02 255/45 R20 105T</model>
       <brand>doublestar</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="16" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="13" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>86300</price>
@@ -14011,7 +14146,7 @@
       <model>DoubleStar DW02 275/50 R20 113T XL</model>
       <brand>doublestar</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="16" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="13" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>93618</price>
@@ -14290,7 +14425,7 @@
       <model>Gislaved Arctic Control 275/50 R20 113T</model>
       <brand>gislaved</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="17" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="13" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>150288</price>
@@ -14709,6 +14844,24 @@
       </availabilities>
       <price>108850</price>
     </offer>
+    <offer sku="207647">
+      <model>Goodyear ULTRAGRIP ARCTIC 2 SUX 255/45 R20 105T XL шип</model>
+      <brand>goodyear</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>193200</price>
+    </offer>
+    <offer sku="207653">
+      <model>Goodyear ULTRAGRIP ICE G1 SUV 255/55 R20 110T XL</model>
+      <brand>goodyear</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>166040</price>
+    </offer>
     <offer sku="202580">
       <model>Goodyear UltraGrip Arctic 2 255/35 R20 97T шип</model>
       <brand>goodyear</brand>
@@ -14848,10 +15001,19 @@
       <model>Goodyear UltraGrip Arctic 2 SUV D-Stud 255/55 R20 110T XL шип</model>
       <brand>goodyear</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>166600</price>
+      <price>185220</price>
+    </offer>
+    <offer sku="207165">
+      <model>Goodyear UltraGrip Ice 3 225/40 R20 94T</model>
+      <brand>goodyear</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>294250</price>
     </offer>
     <offer sku="205450">
       <model>Goodyear UltraGrip Ice 3 255/50 R20 109T</model>
@@ -14875,7 +15037,7 @@
       <model>Goodyear UltraGrip Ice 3 275/45 R20 110T</model>
       <brand>goodyear</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>131320</price>
@@ -14911,10 +15073,10 @@
       <model>Goodyear UltraGrip Ice Arctic 2 SUV 255/50 R20 109T шип</model>
       <brand>goodyear</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>147175</price>
+      <price>161700</price>
     </offer>
     <offer sku="205455">
       <model>Goodyear UltraGrip Ice Arctic 2 SUV 255/55 R20 110T шип</model>
@@ -14929,7 +15091,7 @@
       <model>Goodyear UltraGrip Ice Arctic SUV 285/50 R20 112T шип</model>
       <brand>goodyear</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="5" stockCount="2"/>
+        <availability available="yes" storeId="PP1" preOrder="5" stockCount="3"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>174870</price>
@@ -14942,6 +15104,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>194880</price>
+    </offer>
+    <offer sku="207164">
+      <model>Goodyear UltraGrip Performance 3 245/35 R20 98V</model>
+      <brand>goodyear</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>376750</price>
     </offer>
     <offer sku="202784">
       <model>Goodyear UltraGrip Performance 3 245/40 R20 99W</model>
@@ -15013,7 +15184,7 @@
         <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>335500</price>
+      <price>314875</price>
     </offer>
     <offer sku="202924">
       <model>Goodyear UltraGrip Performance 3 295/35 R20 105W</model>
@@ -15022,7 +15193,7 @@
         <availability available="yes" storeId="PP1" preOrder="11" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>376750</price>
+      <price>323125</price>
     </offer>
     <offer sku="204863">
       <model>Goodyear UltraGrip Performance 3 295/40 R20 110V XL</model>
@@ -15190,7 +15361,7 @@
       <model>Grenlander ICEHAWKE I 235/55 R20 105H</model>
       <brand>grenlander</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="7" stockCount="2"/>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>59942</price>
@@ -15901,19 +16072,19 @@
       <model>Hankook WiNter i*cept X RW10 275/40 R20 106T</model>
       <brand>hankook</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="9" stockCount="5"/>
+        <availability available="yes" storeId="PP1" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>113245</price>
+      <price>113680</price>
     </offer>
     <offer sku="200705">
       <model>Hankook WiNter i*cept X RW10 275/45 R20 110T</model>
       <brand>hankook</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>118175</price>
+      <price>112250</price>
     </offer>
     <offer sku="200839">
       <model>Hankook WiNter i*cept evo3 W330 275/45 R20 110W (4-5 лет)</model>
@@ -16108,10 +16279,10 @@
       <model>Hankook Winter I*Pike X W429A 255/50 R20 105T шип</model>
       <brand>hankook</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>135865</price>
+      <price>111720</price>
     </offer>
     <offer sku="200746">
       <model>Hankook Winter I*Pike X W429A 275/55 R20 117T шип</model>
@@ -16135,7 +16306,7 @@
       <model>Hankook Winter i cept Evo 3 X W330A 285/45 R20 112V XL</model>
       <brand>hankook</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="17" stockCount="2"/>
+        <availability available="yes" storeId="PP1" preOrder="13" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>157960</price>
@@ -16207,7 +16378,7 @@
       <model>Hankook Winter i*Cept Evo 4 W340 245/35 R20 95W XL</model>
       <brand>hankook</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>211750</price>
@@ -16351,10 +16522,10 @@
       <model>Hankook Winter i*cept X 255/45 R20 101T</model>
       <brand>hankook</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>118370</price>
+      <price>110880</price>
     </offer>
     <offer sku="206107">
       <model>Hankook Winter i*cept X RW10 245/50 R20 105T</model>
@@ -16648,10 +16819,10 @@
       <model>Ikon Autograph Ice 10 SUV 255/50 R20 109T шип</model>
       <brand>ikon-tyres</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>149205</price>
+      <price>191125</price>
     </offer>
     <offer sku="202457">
       <model>Ikon Autograph Ice 10 SUV 255/55 R20 110T шип</model>
@@ -16801,10 +16972,10 @@
       <model>Ikon Autograph Ice 9 SUV 255/50 R20 109T шип</model>
       <brand>ikon-tyres</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="5"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>130340</price>
+      <price>132675</price>
     </offer>
     <offer sku="205570">
       <model>Ikon Autograph Ice 9 SUV 255/55 R20 110T шип</model>
@@ -16891,7 +17062,7 @@
       <model>Ikon Autograph Ice 9 SUV 285/50 R20 116T шип</model>
       <brand>ikon-tyres</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="1"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>135240</price>
@@ -17107,7 +17278,7 @@
       <model>Ikon Autograph Snow 5 SUV 245/45 R20 103T XL</model>
       <brand>ikon-tyres</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="17" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="16" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>177191</price>
@@ -17611,7 +17782,7 @@
       <model>Kumho Wintercraft WS71 265/45 R20 108V</model>
       <brand>kumho</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="16" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="13" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>156904</price>
@@ -18484,7 +18655,7 @@
       <model>Michelin Pilot Alpin 5 295/30 R20 101V MO1</model>
       <brand>michelin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>508750</price>
@@ -19258,7 +19429,7 @@
       <model>Michelin X-ICE Snow SUV 245/45 R20 103H</model>
       <brand>michelin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>243455</price>
@@ -19285,10 +19456,10 @@
       <model>Michelin X-ICE Snow SUV 275/40 R20 106H</model>
       <brand>michelin</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>321335</price>
+      <price>221415</price>
     </offer>
     <offer sku="201434">
       <model>Michelin X-ICE Snow SUV 285/45 R20 112H</model>
@@ -19321,10 +19492,10 @@
       <model>Michelin X-Ice North 4 245/40 R20 99T шип</model>
       <brand>michelin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>306625</price>
+      <price>305800</price>
     </offer>
     <offer sku="202207">
       <model>Michelin X-Ice North 4 255/40 R20 101H XL шип</model>
@@ -19357,10 +19528,10 @@
       <model>Michelin X-Ice North 4 SUV 235/55 R20 105T шип</model>
       <brand>michelin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>294250</price>
+      <price>277750</price>
     </offer>
     <offer sku="201440">
       <model>Michelin X-Ice North 4 SUV 245/45 R20 103T XL шип</model>
@@ -19495,7 +19666,7 @@
         <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>335500</price>
+      <price>294250</price>
     </offer>
     <offer sku="202380">
       <model>Michelin X-Ice North 4 SUV 285/50 R20 116T шип</model>
@@ -19522,7 +19693,7 @@
         <availability available="yes" storeId="PP1" preOrder="6" stockCount="6"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>347875</price>
+      <price>337150</price>
     </offer>
     <offer sku="203855">
       <model>Michelin X-Ice North 4 SUV 315/35 R20 110T шип</model>
@@ -19564,7 +19735,7 @@
       <model>Michelin X-Ice Snow 275/35 R20 102H</model>
       <brand>michelin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="2"/>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>319000</price>
@@ -19594,7 +19765,7 @@
         <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>307450</price>
+      <price>272800</price>
     </offer>
     <offer sku="202522">
       <model>Michelin X-Ice Snow SUV 255/55 R20 110T</model>
@@ -19639,7 +19810,7 @@
         <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>331375</price>
+      <price>306625</price>
     </offer>
     <offer sku="205682">
       <model>Milever MU069 235/55 R20 102V</model>
@@ -19771,7 +19942,7 @@
       <model>Nexen WINGUARD WinSpike 3 255/45 R20 105T XL шип</model>
       <brand>nexen</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="13" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="16" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>148472</price>
@@ -19870,7 +20041,7 @@
       <model>Nokian Autograph Ice 9 245/40 R20 99T шип</model>
       <brand>nokian</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="17" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="16" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>208796</price>
@@ -19928,6 +20099,33 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>188625</price>
+    </offer>
+    <offer sku="207649">
+      <model>Nokian Finland HAKKAPELIITTA 01 255/50 R20 109T XL шип</model>
+      <brand>nokian</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>182840</price>
+    </offer>
+    <offer sku="207654">
+      <model>Nokian Finland HAKKAPELIITTA 01 255/55 R20 110T XL шип</model>
+      <brand>nokian</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>190540</price>
+    </offer>
+    <offer sku="207645">
+      <model>Nokian Finland Hakkapeliitta 10 SUV 245/45 R20 103T XL шип</model>
+      <brand>nokian</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>223720</price>
     </offer>
     <offer sku="201661">
       <model>Nokian Hakka Black 2 275/35 R20 102Y (4-5 лет)</model>
@@ -20009,6 +20207,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>84624</price>
+    </offer>
+    <offer sku="207691">
+      <model>Nokian Hakkapeliitta 9 SUV 285/45 R20 110T шип</model>
+      <brand>nokian</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="3"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>201740</price>
     </offer>
     <offer sku="207070">
       <model>Nokian Hakkapeliitta 9 SUV 285/45 R20 112T XL шип</model>
@@ -20158,10 +20365,10 @@
       <model>Pirelli ICE ZERO 275/50 R20 113T шип</model>
       <brand>pirelli</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="13" stockCount="7"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>168140</price>
+      <price>154700</price>
     </offer>
     <offer sku="207039">
       <model>Pirelli ICE ZERO 275/55 R20 117H шип</model>
@@ -20176,10 +20383,10 @@
       <model>Pirelli Ice Zero 2 255/40 R20 101H шип</model>
       <brand>pirelli</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="7"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>290125</price>
+      <price>250000</price>
     </offer>
     <offer sku="203563">
       <model>Pirelli Ice Zero 235/55 R20 105T шип</model>
@@ -20550,6 +20757,15 @@
       </availabilities>
       <price>70058</price>
     </offer>
+    <offer sku="206407">
+      <model>Pirelli SCORPION ICE ZERO 2 255/55 R20 110H шип</model>
+      <brand>pirelli</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>181020</price>
+    </offer>
     <offer sku="205774">
       <model>Pirelli SCORPION ICE ZERO 2 275/45 R20 110H шип</model>
       <brand>pirelli</brand>
@@ -20590,10 +20806,10 @@
       <model>Pirelli Scorpion Ice Zero 2 245/45 R20 103H шип</model>
       <brand>pirelli</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>174625</price>
+      <price>189140</price>
     </offer>
     <offer sku="207945">
       <model>Pirelli Scorpion Ice Zero 2 245/50 R20 105T XL шип</model>
@@ -20635,10 +20851,10 @@
       <model>Pirelli Scorpion Ice Zero 2 285/45 R20 112H шип</model>
       <brand>pirelli</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="yes" storeId="PP1" stockCount="7"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>215460</price>
+      <price>196840</price>
     </offer>
     <offer sku="202961">
       <model>Pirelli Scorpion SealInside 235/50 R20 100T AO Elect</model>
@@ -20792,6 +21008,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>306287</price>
+    </offer>
+    <offer sku="206410">
+      <model>Pirelli Winter Ice Zero Friction 3 255/55 R20 110H</model>
+      <brand>pirelli</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>157500</price>
     </offer>
     <offer sku="202602">
       <model>Pirelli Winter SottoZero 3 245/40 R20 99V RunFlat</model>
@@ -21292,10 +21517,10 @@
       <model>Sailun Ice Blazer Arctic EVO 245/45 R20 103T</model>
       <brand>sailun</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="16" stockCount="6"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="6"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>105878</price>
+      <price>89650</price>
     </offer>
     <offer sku="203642">
       <model>Sailun Ice Blazer Arctic EVO 245/50 R20</model>
@@ -21711,6 +21936,15 @@
       </availabilities>
       <price>180837</price>
     </offer>
+    <offer sku="207637">
+      <model>Toyo OBSERVE ICE-FREEZER 235/55 R20 105T шип</model>
+      <brand>toyo</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>93468</price>
+    </offer>
     <offer sku="201865">
       <model>Toyo Observe GSi6 235/55 R20 102H</model>
       <brand>toyo</brand>
@@ -21805,7 +22039,7 @@
       <model>Trazano SU318 245/50 R20 102V</model>
       <brand>trazano</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="5" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>54393</price>
@@ -21890,6 +22124,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>127608</price>
+    </offer>
+    <offer sku="207655">
+      <model>Triangle PL02 265/40 R20 104V</model>
+      <brand>triangle</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="2"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>66994</price>
     </offer>
     <offer sku="206730">
       <model>Triangle Snow Link PL02 113V16 275/50 R20</model>
@@ -22012,10 +22255,10 @@
       <model>Triangle TRIN PL02 255/45 R20 105V</model>
       <brand>triangle</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="2"/>
+        <availability available="yes" storeId="PP1" preOrder="13" stockCount="3"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>83743</price>
+      <price>105234</price>
     </offer>
     <offer sku="207975">
       <model>Triangle TRIN PL02 255/55 R20 110V</model>
@@ -22043,6 +22286,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>82139</price>
+    </offer>
+    <offer sku="208257">
+      <model>Triangle TRIN PL02 315/35 R20 110V</model>
+      <brand>triangle</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="5"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>104475</price>
     </offer>
     <offer sku="207023">
       <model>Wanli SU125 265/55 R20 113V XL</model>
@@ -22408,10 +22660,10 @@
       <model>Yokohama Ice Guard IG65 235/55 R20 102T шип</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>114800</price>
+      <price>107240</price>
     </offer>
     <offer sku="207011">
       <model>Yokohama Ice Guard IG65 265/45 R20 104T шип</model>
@@ -22453,10 +22705,10 @@
       <model>Yokohama Ice Guard IG65 275/50 R20 113T шип</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="13" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>155436</price>
+      <price>165748</price>
     </offer>
     <offer sku="207067">
       <model>Yokohama Ice Guard IG65 285/45 R20 112T шип</model>
@@ -22471,10 +22723,10 @@
       <model>Yokohama Ice Guard IG65 285/50 R20 116T шип</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>145460</price>
+      <price>136360</price>
     </offer>
     <offer sku="206176">
       <model>Yokohama Ice Guard SUV G075 235/55 R20 102Q</model>
@@ -22606,7 +22858,7 @@
       <model>Yokohama iceGUARD G075 275/45 R20 110H</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="4"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>141295</price>
@@ -22615,7 +22867,7 @@
       <model>Yokohama iceGUARD iG60A 245/45 R20 99Q RunFlat</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="2"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>188221</price>
@@ -22624,10 +22876,19 @@
       <model>Yokohama iceGUARD iG65 275/45 R20 110T шип</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="4"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>150205</price>
+    </offer>
+    <offer sku="207528">
+      <model>Yokohama iceGUARD iG65 315/35 R20 110T XL шип</model>
+      <brand>yokohama</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="2"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>162260</price>
     </offer>
     <offer sku="202249">
       <model>Yokohama iceGuard Studless G075 275/45 R20 110Q XL</model>
@@ -22683,6 +22944,24 @@
       </availabilities>
       <price>64624</price>
     </offer>
+    <offer sku="207629">
+      <model>Aplus A703 235/50 R19 103T XL шип</model>
+      <brand>aplus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>58208</price>
+    </offer>
+    <offer sku="207634">
+      <model>Aplus A703 235/55 R19 105T XL шип</model>
+      <brand>aplus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="1"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>57399</price>
+    </offer>
     <offer sku="200032">
       <model>Aplus A703 265/55 R19 113T шип</model>
       <brand>aplus</brand>
@@ -22691,6 +22970,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>74566</price>
+    </offer>
+    <offer sku="207602">
+      <model>Arivo ICE CLAW ARW7 225/40 R19 XL шип</model>
+      <brand>arivo</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="6"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>65260</price>
     </offer>
     <offer sku="204006">
       <model>Arivo ICE CLAW ARW7 225/55 R19 103T шип</model>
@@ -22714,10 +23002,10 @@
       <model>Arivo ICE CLAW ARW7 235/50 R19 103T шип</model>
       <brand>arivo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>64277</price>
+      <price>68613</price>
     </offer>
     <offer sku="204761">
       <model>Arivo ICE CLAW ARW7 245/40 R19 98T шип</model>
@@ -22732,10 +23020,10 @@
       <model>Arivo ICE CLAW ARW7 275/35 R19 100T шип</model>
       <brand>arivo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="6"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>66474</price>
+      <price>70809</price>
     </offer>
     <offer sku="202260">
       <model>Arivo ICE CLAW ARW8 235/55 R19 105T XL шип</model>
@@ -23065,10 +23353,10 @@
       <model>Bridgestone BLIZZAK SPIKE 3 265/50 R19 110T шип</model>
       <brand>bridgestone</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>136735</price>
+      <price>124460</price>
     </offer>
     <offer sku="205135">
       <model>Bridgestone BLIZZAK SPIKE 3 265/55 R19 113T шип</model>
@@ -23479,19 +23767,19 @@
       <model>Compasal WINTER STUD 235/60 R19 107T шип</model>
       <brand>compasal</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>84335</price>
+      <price>88671</price>
     </offer>
     <offer sku="204976">
       <model>Compasal WINTER STUD 265/55 R19 113T шип</model>
       <brand>compasal</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>70694</price>
+      <price>75029</price>
     </offer>
     <offer sku="204547">
       <model>Continental Conti4x4Contact 275/45 R19 108V</model>
@@ -23902,10 +24190,10 @@
       <model>Continental IceContact 8 235/50 R19 103T шип</model>
       <brand>continental</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>161385</price>
+      <price>150500</price>
     </offer>
     <offer sku="200634">
       <model>Continental IceContact 8 235/55 R19 105T шип</model>
@@ -24640,7 +24928,7 @@
       <model>DoubleStar DW02 225/55 R19 99T</model>
       <brand>doublestar</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="5" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="7" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>57283</price>
@@ -24676,7 +24964,7 @@
       <model>DoubleStar DW02 255/50 R19 107T</model>
       <brand>doublestar</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="13" stockCount="3"/>
+        <availability available="yes" storeId="PP1" preOrder="16" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>84882</price>
@@ -24915,6 +25203,15 @@
       </availabilities>
       <price>95235</price>
     </offer>
+    <offer sku="207609">
+      <model>Fronway ICEPLUS STUD II 225/55 R19 103T шип</model>
+      <brand>fronway</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>84451</price>
+    </offer>
     <offer sku="207845">
       <model>Gislaved ActiveControl 235/50 R19 99V</model>
       <brand>gislaved</brand>
@@ -25000,7 +25297,7 @@
       <model>Gislaved Soft*Frost 200 SUV 235/55 R19 105T XL</model>
       <brand>gislaved</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="3"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="7"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>88248</price>
@@ -25486,10 +25783,10 @@
       <model>Haida Winter HD687 225/55 R19 99H</model>
       <brand>haida</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>60347</price>
+      <price>53353</price>
     </offer>
     <offer sku="200722">
       <model>Haida Winter HD687 235/50 R19 103V</model>
@@ -25666,19 +25963,19 @@
       <model>Hankook WiNter i*cept X RW10 235/55 R19 101T</model>
       <brand>hankook</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>111505</price>
+      <price>91387</price>
     </offer>
     <offer sku="205547">
       <model>Hankook WiNter i*cept X RW10 255/50 R19 103T</model>
       <brand>hankook</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="7" stockCount="2"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>99711</price>
+      <price>93699</price>
     </offer>
     <offer sku="200717">
       <model>Hankook WiNter i*cept X RW10 255/55 R19 111T</model>
@@ -26215,10 +26512,10 @@
       <model>Ikon Autograph Ice 9 SUV 225/55 R19 103T шип</model>
       <brand>ikon-tyres</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="5" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>125570</price>
+      <price>127890</price>
     </offer>
     <offer sku="201098">
       <model>Ikon Autograph Ice 9 SUV 235/45 R19 99T шип</model>
@@ -27165,6 +27462,15 @@
       </availabilities>
       <price>71272</price>
     </offer>
+    <offer sku="207648">
+      <model>Mazzini SNOW LEOPARD 255/50 R19 107T</model>
+      <brand>mazzini</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="1"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>53006</price>
+    </offer>
     <offer sku="205662">
       <model>Mazzini SNOWLEOPARD 2 245/45 R19 102H</model>
       <brand>mazzini</brand>
@@ -27727,7 +28033,7 @@
       <model>Michelin X-ICE SNOW 225/45 R19 96T</model>
       <brand>michelin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>200680</price>
@@ -27754,7 +28060,7 @@
       <model>Michelin X-ICE SNOW 255/50 R19 107T</model>
       <brand>michelin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>217210</price>
@@ -27802,7 +28108,7 @@
         <availability available="yes" storeId="PP1" preOrder="11" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>335500</price>
+      <price>319000</price>
     </offer>
     <offer sku="202325">
       <model>Michelin X-Ice North 4 245/40 R19 98T шип</model>
@@ -27925,7 +28231,7 @@
       <model>Michelin X-Ice Snow 245/40 R19 98H</model>
       <brand>michelin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>314875</price>
@@ -27952,7 +28258,7 @@
       <model>Michelin X-Ice Snow 275/35 R19 100H</model>
       <brand>michelin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>356125</price>
@@ -27973,7 +28279,7 @@
         <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>267850</price>
+      <price>248875</price>
     </offer>
     <offer sku="207958">
       <model>Michelin X-ice NORTH 4 255/40 R19 100H XL шип</model>
@@ -27982,13 +28288,13 @@
         <availability available="yes" storeId="PP1" preOrder="6" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>334675</price>
+      <price>323125</price>
     </offer>
     <offer sku="207985">
       <model>Michelin X-ice NORTH 4 SUV 265/50 R19 110T XL шип</model>
       <brand>michelin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="4"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>325600</price>
@@ -28000,7 +28306,7 @@
         <availability available="yes" storeId="PP1" preOrder="6" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>131725</price>
+      <price>129250</price>
     </offer>
     <offer sku="201578">
       <model>Michelin e.Primacy 225/55 R19 103V</model>
@@ -28083,6 +28389,24 @@
       </availabilities>
       <price>121000</price>
     </offer>
+    <offer sku="207635">
+      <model>Nokian Finland Hakkapeliitta 01 235/55 R19 105T XL шип</model>
+      <brand>nokian</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>156940</price>
+    </offer>
+    <offer sku="207658">
+      <model>Nokian Finland Hakkapeliitta 10 SUV 265/50 R19 110T XL шип</model>
+      <brand>nokian</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>225540</price>
+    </offer>
     <offer sku="201635">
       <model>Nokian Hakka Black 2 225/45 R19 96W (4-5 лет)</model>
       <brand>nokian</brand>
@@ -28155,11 +28479,20 @@
       </availabilities>
       <price>238560</price>
     </offer>
+    <offer sku="207644">
+      <model>Nokian Hakkapeliitta 9 245/45 R19 102T XL шип</model>
+      <brand>nokian</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="2"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>158760</price>
+    </offer>
     <offer sku="201638">
       <model>Nokian Hakkapeliitta R3 235/40 R19 96T (4-5 лет)</model>
       <brand>nokian</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="2"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>47746</price>
@@ -28222,7 +28555,7 @@
       <model>Pirelli ICE ZERO 255/50 R19 107T шип</model>
       <brand>pirelli</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="13" stockCount="5"/>
+        <availability available="yes" storeId="PP1" preOrder="17" stockCount="5"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>129266</price>
@@ -28254,11 +28587,20 @@
       </availabilities>
       <price>119160</price>
     </offer>
+    <offer sku="207163">
+      <model>Pirelli Ice Zero Friction 235/40 R19 96H</model>
+      <brand>pirelli</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>145750</price>
+    </offer>
     <offer sku="202750">
       <model>Pirelli Ice Zero Friction 235/40 R19 99H</model>
       <brand>pirelli</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>145750</price>
@@ -28321,7 +28663,7 @@
       <model>Pirelli P Zero 265/40 R19 98Y</model>
       <brand>pirelli</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>166460</price>
@@ -28546,7 +28888,7 @@
       <model>Pirelli Scorpion Ice Zero2 255/50 R19 107H шип</model>
       <brand>pirelli</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="17" stockCount="5"/>
+        <availability available="yes" storeId="PP1" preOrder="13" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>179278</price>
@@ -28735,7 +29077,7 @@
       <model>RoadX RX FROST WU02 235/55 R19 101H</model>
       <brand>roadx</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>64624</price>
@@ -29086,7 +29428,7 @@
       <model>Sunny NW333 225/55 R19 99H</model>
       <brand>sunny</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>59075</price>
@@ -29140,10 +29482,19 @@
       <model>Toyo Ice-Freezer SUV 265/55 R19 113H шип</model>
       <brand>toyo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>133980</price>
+      <price>114380</price>
+    </offer>
+    <offer sku="207652">
+      <model>Toyo OBSERVE ICE-FREEZER 255/55 R19 111T шип</model>
+      <brand>toyo</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>101500</price>
     </offer>
     <offer sku="201862">
       <model>Toyo Observe GSi6 265/55 R19 113V</model>
@@ -29153,6 +29504,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>89711</price>
+    </offer>
+    <offer sku="207636">
+      <model>Toyo Observe Ice-Freezer 235/55 R19 шип</model>
+      <brand>toyo</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>84566</price>
     </offer>
     <offer sku="201868">
       <model>Transmate FROST BITE TW01 235/55 R19 105T</model>
@@ -29279,6 +29639,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>57688</price>
+    </offer>
+    <offer sku="207633">
+      <model>Westlake SW618 235/55 R19 105H XL</model>
+      <brand>westlake</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>50231</price>
     </offer>
     <offer sku="206112">
       <model>Yokohama ADVAN SPORT V105 275/35 R19 96Y RunFlat</model>
@@ -29527,7 +29896,7 @@
       <model>Yokohama Ice Guard SUV G075 265/55 R19 113Q</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>141520</price>
@@ -29635,7 +30004,7 @@
       <model>Yokohama iceGUARD iG65 245/45 R19 102T XL шип</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>142714</price>
@@ -29703,6 +30072,24 @@
       </availabilities>
       <price>58728</price>
     </offer>
+    <offer sku="207585">
+      <model>Aplus A703 215/55 R18 99T XL шип</model>
+      <brand>aplus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>48382</price>
+    </offer>
+    <offer sku="207607">
+      <model>Aplus A703 225/55 R18 102T XL шип</model>
+      <brand>aplus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="3"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>58902</price>
+    </offer>
     <offer sku="200005">
       <model>Aplus A703 225/60 R18 104T шип</model>
       <brand>aplus</brand>
@@ -29720,6 +30107,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>55549</price>
+    </offer>
+    <offer sku="207631">
+      <model>Aplus A703 235/55 R18 104T XL шип</model>
+      <brand>aplus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>55434</price>
     </offer>
     <offer sku="200033">
       <model>Aplus A703 235/65 R18 110T шип</model>
@@ -29752,7 +30148,7 @@
       <model>Arivo ICE CLAW ARW7 225/45 R18 95T шип</model>
       <brand>arivo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="yes" storeId="PP1" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>50751</price>
@@ -30409,7 +30805,7 @@
       <model>Bridgestone Alenza 001 275/60 R18 113V (4-5 лет)</model>
       <brand>bridgestone</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="6"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>73873</price>
@@ -31426,7 +31822,7 @@
       <model>Continental PremiumContact 6 225/60 R18 104V</model>
       <brand>continental</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>121220</price>
@@ -31957,7 +32353,7 @@
       <model>Cordiant Snow Cross 2 SUV 235/55 R18 104T шип</model>
       <brand>cordiant</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="5"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>99055</price>
@@ -32254,7 +32650,7 @@
       <model>Double Coin DC-ICETRAC 265/60 R18 114T шип</model>
       <brand>doublecoin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="7"/>
+        <availability available="yes" storeId="PP1" stockCount="3"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>75434</price>
@@ -32988,6 +33384,24 @@
       </availabilities>
       <price>88462</price>
     </offer>
+    <offer sku="207639">
+      <model>Freedom-Drive North Claw 235/60 R18 107H шип</model>
+      <brand>freedom-drive</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>52197</price>
+    </offer>
+    <offer sku="207625">
+      <model>Freedom-Drive Winter cross SG 235/45 R18 94T</model>
+      <brand>freedom-drive</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>46763</price>
+    </offer>
     <offer sku="202765">
       <model>General Tire Grabber AT3 265/60 R18 110H</model>
       <brand>general-tire</brand>
@@ -33204,6 +33618,15 @@
       </availabilities>
       <price>117618</price>
     </offer>
+    <offer sku="207608">
+      <model>Golden Crown SW508 225/55 R18 98H</model>
+      <brand>golden-crown</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>42139</price>
+    </offer>
     <offer sku="205372">
       <model>Goodyear EAGLE F1 Asymmetric 3 SUV 235/55 R18 100V</model>
       <brand>goodyear</brand>
@@ -33383,6 +33806,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>126630</price>
+    </offer>
+    <offer sku="207626">
+      <model>Goodyear UltraGrip Arctic 2 SUV 235/45 R18 98T XL шип</model>
+      <brand>goodyear</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>134400</price>
     </offer>
     <offer sku="205445">
       <model>Goodyear UltraGrip Arctic 2 SUV 235/65 R18 110T шип</model>
@@ -33582,6 +34014,15 @@
       </availabilities>
       <price>64335</price>
     </offer>
+    <offer sku="207650">
+      <model>Haida WINTER HD687 255/55 R18 109T</model>
+      <brand>haida</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="2"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>52775</price>
+    </offer>
     <offer sku="200667">
       <model>Haida Winter HD617 235/60 R18 103T</model>
       <brand>haida</brand>
@@ -33590,6 +34031,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>56763</price>
+    </offer>
+    <offer sku="207600">
+      <model>Haida Winter HD677 225/40 R18 92T шип</model>
+      <brand>haida</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="1"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>48150</price>
     </offer>
     <offer sku="200674">
       <model>Haida Winter HD677 225/45 R18 95T шип</model>
@@ -33600,14 +34050,23 @@
       </availabilities>
       <price>59191</price>
     </offer>
+    <offer sku="207632">
+      <model>Haida Winter HD677 235/55 R18 104T шип</model>
+      <brand>haida</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="1"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>52659</price>
+    </offer>
     <offer sku="200693">
       <model>Haida Winter HD677 265/60 R18 114T шип</model>
       <brand>haida</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>76763</price>
+      <price>65607</price>
     </offer>
     <offer sku="200691">
       <model>Haida Winter HD687 215/55 R18 99H</model>
@@ -33649,10 +34108,10 @@
       <model>Haida Winter HD687 265/60 R18 114T</model>
       <brand>haida</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="3"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>65434</price>
+      <price>56243</price>
     </offer>
     <offer sku="206048">
       <model>Hankook Dynapro HP2 RA33 235/55 R18 104H</model>
@@ -33919,10 +34378,10 @@
       <model>Hankook W429 Winter i*Pike RS2 215/55 R18 99T XL шип</model>
       <brand>hankook</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="3"/>
+        <availability available="yes" storeId="PP1" stockCount="3"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>119894</price>
+      <price>80289</price>
     </offer>
     <offer sku="207741">
       <model>Hankook W429 Winter i*Pike RS2 225/40 R18 92T XL шип</model>
@@ -34144,10 +34603,10 @@
       <model>Hankook Winter i*Pike X 235/55 R18 104T шип</model>
       <brand>hankook</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>98210</price>
+      <price>93815</price>
     </offer>
     <offer sku="203654">
       <model>Hankook Winter i*Pike X 245/60 R18 105T шип</model>
@@ -34274,6 +34733,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>110200</price>
+    </offer>
+    <offer sku="207640">
+      <model>Hankook Winter i*pike X W429A 235/60 R18 107T шип</model>
+      <brand>hankook</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="1"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>77977</price>
     </offer>
     <offer sku="201022">
       <model>Ikon Autograph Aqua 3 SUV 215/55 R18 99V</model>
@@ -34792,7 +35260,7 @@
       <model>Ikon Autograph Snow 5 245/45 R18 100T</model>
       <brand>ikon-tyres</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>138910</price>
@@ -34930,7 +35398,7 @@
         <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>128615</price>
+      <price>130935</price>
     </offer>
     <offer sku="200779">
       <model>Ikon Autograph Snow 5 SUV 285/60 R18 116R</model>
@@ -35197,7 +35665,7 @@
       <model>Ikon Character Ice 7 SUV 265/60 R18 114T шип</model>
       <brand>ikon-tyres</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>85376</price>
@@ -36498,6 +36966,15 @@
       </availabilities>
       <price>195250</price>
     </offer>
+    <offer sku="207167">
+      <model>Michelin Anakee Wild 150/70 R18 70R</model>
+      <brand>michelin</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" preOrder="11" stockCount="1"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>232375</price>
+    </offer>
     <offer sku="206028">
       <model>Michelin LATITUDE SPORT 3 235/55 R18 100V</model>
       <brand>michelin</brand>
@@ -36970,7 +37447,7 @@
       <model>Michelin X-Ice North 4 SUV 235/55 R18 104T шип</model>
       <brand>michelin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>170955</price>
@@ -37119,6 +37596,15 @@
       </availabilities>
       <price>51329</price>
     </offer>
+    <offer sku="207670">
+      <model>Nankang WS-1 Ice Activa 265/60 R18 110Q</model>
+      <brand>nankang</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>79942</price>
+    </offer>
     <offer sku="205710">
       <model>Nexen N'Fera RU1 215/55 R18 99V</model>
       <brand>nexen</brand>
@@ -37164,6 +37650,15 @@
       </availabilities>
       <price>170500</price>
     </offer>
+    <offer sku="207671">
+      <model>Nexen Winguard Winspike SUV 265/60 R18 114T шип</model>
+      <brand>nexen</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="3"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>90347</price>
+    </offer>
     <offer sku="201630">
       <model>Nitto NT421Q 215/50 R18 92V</model>
       <brand>nitto</brand>
@@ -37208,6 +37703,24 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>152787</price>
+    </offer>
+    <offer sku="207627">
+      <model>Nokian Finland Hakkapeliitta 10 235/45 R18 98T XL шип</model>
+      <brand>nokian</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>137620</price>
+    </offer>
+    <offer sku="207641">
+      <model>Nokian Finland Hakkapeliitta 10 SUV 235/60 R18 107T XL шип</model>
+      <brand>nokian</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>133000</price>
     </offer>
     <offer sku="201697">
       <model>Nokian Hakka Blue 3 SUV 215/55 R18 99V</model>
@@ -37636,10 +38149,10 @@
       <model>Pirelli SCORPION ICE ZERO 2 235/55 R18 104H шип</model>
       <brand>pirelli</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>154280</price>
+      <price>128000</price>
     </offer>
     <offer sku="201714">
       <model>Pirelli Scorpion All Terrain Plus 265/65 R18 114T</model>
@@ -37676,6 +38189,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>151938</price>
+    </offer>
+    <offer sku="207638">
+      <model>Pirelli Scorpion Ice Zero 2 KS 235/60 R18 107H XL шип</model>
+      <brand>pirelli</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>125020</price>
     </offer>
     <offer sku="205785">
       <model>Pirelli Scorpion Verde 215/55 R18 99V</model>
@@ -37843,7 +38365,7 @@
       <model>Roadcruza RA1100 285/60 R18 116T</model>
       <brand>roadcruza</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>99550</price>
@@ -38059,7 +38581,7 @@
       <model>Rotalla SETULA W RACE S500 265/60 R18 114T шип</model>
       <brand>rotalla</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="9" stockCount="2"/>
+        <availability available="yes" storeId="PP1" preOrder="9" stockCount="1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>76185</price>
@@ -38766,14 +39288,23 @@
       </availabilities>
       <price>159569</price>
     </offer>
+    <offer sku="207685">
+      <model>Toyo OBSERVE ICE-FREEZER 265/60 R18 114T шип</model>
+      <brand>toyo</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>93006</price>
+    </offer>
     <offer sku="201860">
       <model>Toyo Observe Ice-Freezer 225/60 R18 100T шип</model>
       <brand>toyo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>86474</price>
+      <price>76243</price>
     </offer>
     <offer sku="201857">
       <model>Toyo Proxes Comfort 235/65 R18 110W</model>
@@ -38873,6 +39404,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>55896</price>
+    </offer>
+    <offer sku="207628">
+      <model>Triangle IcelynX TI501 235/45 R18 98T шип</model>
+      <brand>triangle</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>55087</price>
     </offer>
     <offer sku="207087">
       <model>Triangle IcelynX TI501 265/65 R18 114T шип</model>
@@ -39022,7 +39562,7 @@
       <model>Viatti Bosco AT (V-237) 225/55 R18 102V</model>
       <brand>viatti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>49884</price>
@@ -39112,7 +39652,7 @@
       <model>Viatti Bosco HT V-238 225/60 R18 100V</model>
       <brand>viatti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="2"/>
+        <availability available="yes" storeId="PP1" stockCount="6"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>49480</price>
@@ -39288,6 +39828,24 @@
       </availabilities>
       <price>100094</price>
     </offer>
+    <offer sku="207611">
+      <model>Westlake SW628 225/60 R18 104H</model>
+      <brand>westlake</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>47110</price>
+    </offer>
+    <offer sku="207643">
+      <model>Westlake Z-506 245/40 R18 97T XL шип</model>
+      <brand>westlake</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>50462</price>
+    </offer>
     <offer sku="6018">
       <model>215/55R18 99V G058 Yokohama</model>
       <brand>yokohama</brand>
@@ -39414,6 +39972,15 @@
       </availabilities>
       <price>112000</price>
     </offer>
+    <offer sku="207651">
+      <model>Yokohama ICE GUARD IG65 255/55 R18 109T шип</model>
+      <brand>yokohama</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>96600</price>
+    </offer>
     <offer sku="202043">
       <model>Yokohama IG 55 255/55 R18 109T (4-5 лет)</model>
       <brand>yokohama</brand>
@@ -39466,7 +40033,7 @@
         <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>82139</price>
+      <price>75434</price>
     </offer>
     <offer sku="201933">
       <model>Yokohama Ice Guard IG60 215/55 R18 99Q</model>
@@ -39553,7 +40120,7 @@
       <model>Yokohama Ice Guard IG70 225/45 R18 95Q</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="7" stockCount="5"/>
+        <availability available="yes" storeId="PP1" preOrder="7" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>87052</price>
@@ -39589,10 +40156,10 @@
       <model>Yokohama Ice Guard SUV G075 235/60 R18 107Q</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>96532</price>
+      <price>87341</price>
     </offer>
     <offer sku="201924">
       <model>Yokohama Ice Guard SUV G075 235/65 R18 106Q</model>
@@ -39611,6 +40178,24 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>142680</price>
+    </offer>
+    <offer sku="207614">
+      <model>Yokohama IceGUARD iG60A 235/40 R18 95Q</model>
+      <brand>yokohama</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="1"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>84682</price>
+    </offer>
+    <offer sku="207601">
+      <model>Yokohama IceGuard IG52C 225/40 R18 92T</model>
+      <brand>yokohama</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>75665</price>
     </offer>
     <offer sku="202061">
       <model>Yokohama IceGuard IG52C 235/55 R18 100T</model>
@@ -39711,11 +40296,20 @@
       </availabilities>
       <price>106521</price>
     </offer>
+    <offer sku="207610">
+      <model>Yokohama iceGUARD iG65 225/60 R18 104T XL шип</model>
+      <brand>yokohama</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>84335</price>
+    </offer>
     <offer sku="207843">
       <model>Yokohama iceGUARD iG65 235/50 R18 101T XL шип</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="3"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="5"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>137302</price>
@@ -39765,6 +40359,15 @@
       </availabilities>
       <price>50405</price>
     </offer>
+    <offer sku="207594">
+      <model>Aplus A506 215/60 R17 96S</model>
+      <brand>aplus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>42832</price>
+    </offer>
     <offer sku="200008">
       <model>Aplus A506 225/50 R17 98S</model>
       <brand>aplus</brand>
@@ -39796,10 +40399,10 @@
       <model>Aplus A703 215/55 R17 98T шип</model>
       <brand>aplus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>57803</price>
+      <price>47572</price>
     </offer>
     <offer sku="200021">
       <model>Aplus A703 215/60 R17 100T шип</model>
@@ -39886,10 +40489,19 @@
       <model>Arivo WINMASTER PROX ARW 2 245/70 R17 114T</model>
       <brand>arivo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="7" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>59191</price>
+      <price>54855</price>
+    </offer>
+    <offer sku="204984">
+      <model>Atlander LanderStuds ATL78 225/60 R17 95T шип</model>
+      <brand>atlander</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>56647</price>
     </offer>
     <offer sku="204813">
       <model>Atlander LanderStuds ATL78 265/65 R17 98T шип</model>
@@ -40575,6 +41187,15 @@
       </availabilities>
       <price>53642</price>
     </offer>
+    <offer sku="207605">
+      <model>Blackhawk Ice Prey HW03 225/50 R17 98H XL</model>
+      <brand>blackhawk</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>47919</price>
+    </offer>
     <offer sku="200205">
       <model>Bridgestone ADRIN 004 215/55 R17 94W</model>
       <brand>bridgestone</brand>
@@ -40651,7 +41272,7 @@
       <model>Bridgestone BLIZZAK DM-V3 265/65 R17 112R</model>
       <brand>bridgestone</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="7"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>121510</price>
@@ -41317,10 +41938,10 @@
       <model>Chaoyang SW628 225/60 R17 99T</model>
       <brand>chaoyang</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="7" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>49075</price>
+      <price>53410</price>
     </offer>
     <offer sku="205170">
       <model>Chaoyang SW628 285/65 R17 116T</model>
@@ -41362,7 +41983,7 @@
       <model>Comforser CF1100 265/65 R17 112S</model>
       <brand>comforser</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="5"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>87546</price>
@@ -41461,10 +42082,10 @@
       <model>Compasal WINTER STUD 215/65 R17 103T шип</model>
       <brand>compasal</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>56532</price>
+      <price>52197</price>
     </offer>
     <offer sku="204981">
       <model>Compasal WINTER STUD 225/45 R17 94T шип</model>
@@ -42235,7 +42856,7 @@
       <model>Cordiant Snow Cross 2 215/55 R17 98T шип</model>
       <brand>cordiant</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="1"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="5"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>78348</price>
@@ -42505,7 +43126,7 @@
       <model>Cordiant Winter Drive 2 SUV 225/65 R17 106T</model>
       <brand>cordiant</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="2"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>68578</price>
@@ -43536,6 +44157,15 @@
       </availabilities>
       <price>75838</price>
     </offer>
+    <offer sku="207688">
+      <model>Farroad ARCTIC STU99 265/70 R17 шип</model>
+      <brand>farroad</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="1"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>63526</price>
+    </offer>
     <offer sku="200654">
       <model>Farroad FRD66 275/65 R17 115H</model>
       <brand>farroad</brand>
@@ -43689,14 +44319,50 @@
       </availabilities>
       <price>73677</price>
     </offer>
+    <offer sku="207593">
+      <model>Freedom-Drive North Claw 215/60 R17 96H шип</model>
+      <brand>freedom-drive</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>49884</price>
+    </offer>
+    <offer sku="207604">
+      <model>Freedom-Drive North Claw 225/45 R17 94H шип</model>
+      <brand>freedom-drive</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>43526</price>
+    </offer>
+    <offer sku="207606">
+      <model>Freedom-Drive North Claw 225/50 R17 98H шип</model>
+      <brand>freedom-drive</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>49306</price>
+    </offer>
+    <offer sku="207565">
+      <model>Freedom-Drive Smart Grip 205/50 R17 89S</model>
+      <brand>freedom-drive</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>39133</price>
+    </offer>
     <offer sku="200657">
       <model>Freedom-Drive Winter cross SG 215/50 R17 95S</model>
       <brand>freedom-drive</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>51098</price>
+      <price>39480</price>
     </offer>
     <offer sku="200658">
       <model>Freedom-Drive Winter cross SG 225/65 R17 102S</model>
@@ -43742,6 +44408,24 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>96498</price>
+    </offer>
+    <offer sku="208160">
+      <model>Gislaved ArcticControl 215/55 R17 98T XL</model>
+      <brand>gislaved</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>92785</price>
+    </offer>
+    <offer sku="208170">
+      <model>Gislaved ArcticControl 215/60 R17 100T XL</model>
+      <brand>gislaved</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="5"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>85360</price>
     </offer>
     <offer sku="207618">
       <model>Gislaved EcoControl 205/50 R17 93V XL</model>
@@ -43806,6 +44490,15 @@
       </availabilities>
       <price>112915</price>
     </offer>
+    <offer sku="208161">
+      <model>Gislaved IceControl 215/55 R17 98T XL шип</model>
+      <brand>gislaved</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>117288</price>
+    </offer>
     <offer sku="207699">
       <model>Gislaved IceControl 215/60 R17 96T шип</model>
       <brand>gislaved</brand>
@@ -43855,7 +44548,7 @@
       <model>Gislaved Nord*Frost 200 SUV 225/65 R17 106T XL шип</model>
       <brand>gislaved</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="4"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>78018</price>
@@ -43909,7 +44602,7 @@
       <model>Gislaved SpikeControl 215/50 R17 91T шип</model>
       <brand>gislaved</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="5"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>89485</price>
@@ -44224,7 +44917,7 @@
       <model>Grenlander ICEDEFENSOR STUD Ⅱ 215/45 R17 91T шип</model>
       <brand>grenlander</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="2"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>51618</price>
@@ -44283,6 +44976,24 @@
       </availabilities>
       <price>51792</price>
     </offer>
+    <offer sku="207581">
+      <model>Haida HD677 215/50 R17 95T шип</model>
+      <brand>haida</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="6"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>45954</price>
+    </offer>
+    <offer sku="207686">
+      <model>Haida HD677 265/65 R17 116T</model>
+      <brand>haida</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="1"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>57168</price>
+    </offer>
     <offer sku="200688">
       <model>Haida Winter HD617 215/55 R17 94T</model>
       <brand>haida</brand>
@@ -44296,10 +45007,10 @@
       <model>Haida Winter HD617 215/60 R17 96T</model>
       <brand>haida</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>49249</price>
+      <price>41329</price>
     </offer>
     <offer sku="200690">
       <model>Haida Winter HD617 265/65 R17 112T</model>
@@ -44310,50 +45021,77 @@
       </availabilities>
       <price>61850</price>
     </offer>
+    <offer sku="207566">
+      <model>Haida Winter HD677 205/50 R17 93T шип</model>
+      <brand>haida</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="1"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>44682</price>
+    </offer>
     <offer sku="200696">
       <model>Haida Winter HD677 215/55 R17 98T шип</model>
       <brand>haida</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>51908</price>
+      <price>42370</price>
+    </offer>
+    <offer sku="207592">
+      <model>Haida Winter HD677 215/60 R17 100T шип</model>
+      <brand>haida</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>47225</price>
     </offer>
     <offer sku="200694">
       <model>Haida Winter HD677 225/45 R17 94T шип</model>
       <brand>haida</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>53988</price>
+      <price>44104</price>
     </offer>
     <offer sku="200665">
       <model>Haida Winter HD677 225/50 R17 98T шип</model>
       <brand>haida</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>57572</price>
+      <price>48728</price>
     </offer>
     <offer sku="200695">
       <model>Haida Winter HD677 225/55 R17 101T шип</model>
       <brand>haida</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="4"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>57919</price>
+      <price>48960</price>
+    </offer>
+    <offer sku="207613">
+      <model>Haida Winter HD677 225/65 R17 106T шип</model>
+      <brand>haida</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="1"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>51734</price>
     </offer>
     <offer sku="200673">
       <model>Haida Winter HD677 235/65 R17 108T шип</model>
       <brand>haida</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>64162</price>
+      <price>54509</price>
     </offer>
     <offer sku="200675">
       <model>Haida Winter HD677 265/65 R17 116T шип</model>
@@ -44363,6 +45101,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>71561</price>
+    </offer>
+    <offer sku="207284">
+      <model>Haida Winter HD687 205/55 R17 95H</model>
+      <brand>haida</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" preOrder="8" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>47746</price>
     </offer>
     <offer sku="200689">
       <model>Haida Winter HD687 215/55 R17 98V</model>
@@ -44665,10 +45412,10 @@
       <model>Hankook WiNter i*cept X RW10 265/65 R17 112T</model>
       <brand>hankook</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>101850</price>
+      <price>86994</price>
     </offer>
     <offer sku="205558">
       <model>Hankook WiNter i*cept iZ2 W616 225/50 R17 98T</model>
@@ -44773,10 +45520,10 @@
       <model>Hankook Winter i*Pike RS2 W429 225/55 R17 101T XL шип</model>
       <brand>hankook</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="2"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>75491</price>
+      <price>72543</price>
     </offer>
     <offer sku="205986">
       <model>Hankook Winter i*Pike RW11 225/65 R17 102T</model>
@@ -44809,10 +45556,10 @@
       <model>Hankook Winter i*Pike X W429A 245/70 R17 110T шип</model>
       <brand>hankook</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="2"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>88324</price>
+      <price>89075</price>
     </offer>
     <offer sku="206198">
       <model>Hankook Winter i*Pike X W429A 255/65 R17 114T шип</model>
@@ -46443,6 +47190,15 @@
       </availabilities>
       <price>91445</price>
     </offer>
+    <offer sku="207590">
+      <model>Kumho WinterCraft SUV Ice WS51 215/60 R17 100T</model>
+      <brand>kumho</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>65029</price>
+    </offer>
     <offer sku="203193">
       <model>Kumho WinterCraft WI32 205/50 R17 93T шип</model>
       <brand>kumho</brand>
@@ -47788,7 +48544,7 @@
       <model>Milever MA352 225/55 R17 101W</model>
       <brand>milever</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="2"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>45202</price>
@@ -47998,7 +48754,16 @@
         <availability available="yes" storeId="PP1" preOrder="11" stockCount="4"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>129250</price>
+      <price>116875</price>
+    </offer>
+    <offer sku="207687">
+      <model>Nokian Finland Hakkapeliitta 01 265/65 R17 116T XL шип</model>
+      <brand>nokian</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>176000</price>
     </offer>
     <offer sku="201656">
       <model>Nokian Hakka Black 2 225/50 R17 94W (4-5 лет)</model>
@@ -48234,6 +48999,15 @@
       </availabilities>
       <price>95838</price>
     </offer>
+    <offer sku="207630">
+      <model>Nokian Nordman 7 235/55 R17 103T XL шип</model>
+      <brand>nokian</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="2"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>98840</price>
+    </offer>
     <offer sku="201674">
       <model>Nokian Nordman RS2 SUV 225/60 R17 103R (4-5 лет)</model>
       <brand>nokian</brand>
@@ -48368,6 +49142,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>97370</price>
+    </offer>
+    <offer sku="207597">
+      <model>Pirelli Ice Zero 2 215/65 R17 103T XL шип</model>
+      <brand>pirelli</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>123060</price>
     </offer>
     <offer sku="207666">
       <model>Pirelli Ice Zero 215/50 R17 95T XL шип</model>
@@ -48558,6 +49341,15 @@
       </availabilities>
       <price>132385</price>
     </offer>
+    <offer sku="207591">
+      <model>Pirelli Scorpion Ice Zero 2 215/60 R17 100T шип</model>
+      <brand>pirelli</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>162820</price>
+    </offer>
     <offer sku="205786">
       <model>Pirelli Scorpion Verde 235/60 R17 102V</model>
       <brand>pirelli</brand>
@@ -48629,6 +49421,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>102025</price>
+    </offer>
+    <offer sku="208234">
+      <model>Roadcruza RA1100 245/65 R17 111T XL</model>
+      <brand>roadcruza</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>78100</price>
     </offer>
     <offer sku="207952">
       <model>Roadcruza RA1100 245/70 R17 119/116S</model>
@@ -49908,6 +50709,15 @@
       </availabilities>
       <price>53526</price>
     </offer>
+    <offer sku="207580">
+      <model>Toyo OBGS6 215/45 R17 91H</model>
+      <brand>toyo</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>83873</price>
+    </offer>
     <offer sku="201859">
       <model>Toyo Observe GSi6 215/45 R17 91H</model>
       <brand>toyo</brand>
@@ -50061,6 +50871,15 @@
       </availabilities>
       <price>59075</price>
     </offer>
+    <offer sku="207603">
+      <model>Triangle IcelynX TI501 225/45 R17 94T шип</model>
+      <brand>triangle</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="1"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>49884</price>
+    </offer>
     <offer sku="201876">
       <model>Triangle SnowLink PL01 225/45 R17 94R</model>
       <brand>triangle</brand>
@@ -50074,7 +50893,7 @@
       <model>Triangle SnowLink PL01 225/55 R17 101R</model>
       <brand>triangle</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>55838</price>
@@ -50101,7 +50920,7 @@
       <model>Triangle TI501 215/60 R17 100T шип</model>
       <brand>triangle</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="3"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>73035</price>
@@ -50299,7 +51118,7 @@
       <model>Viatti Bosco AT (V-237) 265/65 R17 112H</model>
       <brand>viatti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="2"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>61445</price>
@@ -50380,7 +51199,7 @@
       <model>Viatti Bosco Nordico (V-523) 215/55 R17 94T шип</model>
       <brand>viatti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="6"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>51445</price>
@@ -50452,7 +51271,7 @@
       <model>Viatti Bosco S/T (V-526) 215/55 R17 94T</model>
       <brand>viatti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="4" stockCount="3"/>
+        <availability available="yes" storeId="PP1" preOrder="4" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>52948</price>
@@ -50623,7 +51442,7 @@
       <model>Viatti Strada 2 (V-134) 225/45 R17 94W</model>
       <brand>viatti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="2"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>57330</price>
@@ -50717,6 +51536,15 @@
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>93757</price>
+    </offer>
+    <offer sku="208171">
+      <model>Yokohama BluEarth-XT AE61 215/60 R17 96V</model>
+      <brand>yokohama</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="7"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>96976</price>
     </offer>
     <offer sku="206116">
       <model>Yokohama BlueEarth AE61 215/60 R17 96H</model>
@@ -50952,6 +51780,15 @@
       </availabilities>
       <price>92486</price>
     </offer>
+    <offer sku="207705">
+      <model>Yokohama IG55 285/65 R17 116T шип</model>
+      <brand>yokohama</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>110880</price>
+    </offer>
     <offer sku="202028">
       <model>Yokohama Ice Guard IG50 225/60 R17 99Q</model>
       <brand>yokohama</brand>
@@ -51073,10 +51910,10 @@
       <model>Yokohama Ice Guard IG65 235/65 R17 108T шип</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="7" stockCount="8"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>99769</price>
+      <price>90231</price>
     </offer>
     <offer sku="201986">
       <model>Yokohama Ice Guard SUV G075 265/65 R17 112Q</model>
@@ -51190,19 +52027,37 @@
       <model>Yokohama iceGUARD iG55 215/55 R17 98T XL шип</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="2"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>92925</price>
+    </offer>
+    <offer sku="207612">
+      <model>Yokohama iceGUARD iG65 225/65 R17 106T шип</model>
+      <brand>yokohama</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>75434</price>
     </offer>
     <offer sku="207854">
       <model>Yokohama iceGUARD iG65 235/55 R17 103T XL шип</model>
       <brand>yokohama</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="6" stockCount="4"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>109879</price>
+    </offer>
+    <offer sku="208243">
+      <model>Yokohama iceGUARD iG65 265/65 R17 116T XL шип</model>
+      <brand>yokohama</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1" preOrder="6" stockCount="3"/>
+        <availability available="no" storeId="PP2"/>
+      </availabilities>
+      <price>119589</price>
     </offer>
     <offer sku="202019">
       <model>Yokohama iceGuard Studless iG70 215/60 R17 96Q</model>
@@ -51337,7 +52192,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>258844</price>
+      <price>267514</price>
     </offer>
     <offer sku="900002">
       <model>Bridgestone Turanza 6 275/35 R22 104Y + 315/30 R22 107Y разноширокий комплект 4 шт (2+2)</model>
@@ -51733,7 +52588,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1151530</price>
+      <price>1342000</price>
     </offer>
     <offer sku="900046">
       <model>Continental VikingContact 8 255/40 R21 102H + 285/35 R21 105H разноширокий комплект 4 шт (2+2)</model>
@@ -51742,7 +52597,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1184300</price>
+      <price>1342000</price>
     </offer>
     <offer sku="900047">
       <model>Continental VikingContact 8 265/40 R21 105H + 295/35 R21 107H разноширокий комплект 4 шт (2+2)</model>
@@ -51751,7 +52606,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1275280</price>
+      <price>1465750</price>
     </offer>
     <offer sku="900048">
       <model>Continental VikingContact 8 275/40 R20 106T + 315/35 R20 110T разноширокий комплект 4 шт (2+2)</model>
@@ -51931,7 +52786,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1672000</price>
+      <price>1498750</price>
     </offer>
     <offer sku="900068">
       <model>Continental WinterContact TS 860 S 255/35 R21 98V + 295/30 R21 102V разноширокий комплект 4 шт (2+2)</model>
@@ -51940,7 +52795,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1713250</price>
+      <price>1540000</price>
     </offer>
     <offer sku="900069">
       <model>Continental WinterContact TS 860 S 255/40 R20 101W + 285/35 R20 104W разноширокий комплект 4 шт (2+2)</model>
@@ -52219,7 +53074,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1101070</price>
+      <price>1059820</price>
     </offer>
     <offer sku="900100">
       <model>Goodyear UltraGrip Performance 3 255/40 R20 101W + 295/35 R20 105W разноширокий комплект 4 шт (2+2)</model>
@@ -52228,7 +53083,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1183570</price>
+      <price>1076320</price>
     </offer>
     <offer sku="900101">
       <model>Goodyear UltraGrip Performance 3 275/35 R20 102W + 285/35 R20 104W разноширокий комплект 4 шт (2+2)</model>
@@ -52237,7 +53092,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1259500</price>
+      <price>1218250</price>
     </offer>
     <offer sku="900102">
       <model>Goodyear UltraGrip Performance 3 275/35 R21 103V + 315/30 R21 105W разноширокий комплект 4 шт (2+2)</model>
@@ -52246,7 +53101,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>880470</price>
+      <price>836360</price>
     </offer>
     <offer sku="900103">
       <model>Goodyear UltraGrip Performance 3 275/45 R21 110V + 315/40 R21 115V разноширокий комплект 4 шт (2+2)</model>
@@ -52255,7 +53110,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1300750</price>
+      <price>1177000</price>
     </offer>
     <offer sku="900104">
       <model>Goodyear UltraGrip Performance 3 285/45 R21 113V + 315/40 R21 115V разноширокий комплект 4 шт (2+2)</model>
@@ -52264,7 +53119,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1300750</price>
+      <price>1218250</price>
     </offer>
     <offer sku="900105">
       <model>Hankook Ventus S1 evo3 K127 265/35 R20 99Y + 295/30 R20 101Y разноширокий комплект 4 шт (2+2)</model>
@@ -52741,7 +53596,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>866520</price>
+      <price>974184</price>
     </offer>
     <offer sku="900158">
       <model>Ikon Tyres Autograph Ice 10 SUV 275/40 R22 107T + 315/35 R22 111T шип разноширокий комплект 4 шт (2+2)</model>
@@ -52966,7 +53821,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>831192</price>
+      <price>740178</price>
     </offer>
     <offer sku="900441">
       <model>Ikon Tyres Autograph Snow 5 SUV 265/40 R21 105T + 295/35 R21 107T разноширокий комплект 4 шт (2+2)</model>
@@ -53038,7 +53893,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1070040</price>
+      <price>1342000</price>
     </offer>
     <offer sku="900442">
       <model>Ikon Tyres Autograph Snow 5 SUV 285/45 R21 113T + 315/40 R21 115T разноширокий комплект 4 шт (2+2)</model>
@@ -53173,7 +54028,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>2274250</price>
+      <price>2109250</price>
     </offer>
     <offer sku="900206">
       <model>Michelin Pilot Alpin 5 265/35 R21 101V + 305/30 R21 104V разноширокий комплект 4 шт (2+2)</model>
@@ -53659,7 +54514,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1586200</price>
+      <price>1546600</price>
     </offer>
     <offer sku="900262">
       <model>Michelin X-Ice North 4 SUV 245/45 R20 103T + 275/40 R20 106T шип разноширокий комплект 4 шт (2+2)</model>
@@ -53677,7 +54532,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1119050</price>
+      <price>1036550</price>
     </offer>
     <offer sku="900264">
       <model>Michelin X-Ice North 4 SUV 265/40 R21 105T + 295/35 R21 107T шип разноширокий комплект 4 шт (2+2)</model>
@@ -53704,7 +54559,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1739650</price>
+      <price>1657150</price>
     </offer>
     <offer sku="900267">
       <model>Michelin X-Ice North 4 SUV 275/45 R20 110T + 305/40 R20 112T шип разноширокий комплект 4 шт (2+2)</model>
@@ -53713,7 +54568,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1174250</price>
+      <price>1152800</price>
     </offer>
     <offer sku="900268">
       <model>Michelin X-Ice North 4 SUV 275/45 R21 110T + 315/40 R21 115T шип разноширокий комплект 4 шт (2+2)</model>
@@ -53722,7 +54577,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1630750</price>
+      <price>1602700</price>
     </offer>
     <offer sku="900459">
       <model>Michelin X-Ice North 4 SUV 285/40 R22 110T + 315/35 R22 111T шип разноширокий комплект 4 шт (2+2)</model>
@@ -53731,7 +54586,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>2150500</price>
+      <price>2068000</price>
     </offer>
     <offer sku="900460">
       <model>Michelin X-Ice North 4 SUV 285/40 R22 110T + 325/35 R22 114H шип разноширокий комплект 4 шт (2+2)</model>
@@ -53740,7 +54595,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>2365000</price>
+      <price>2249500</price>
     </offer>
     <offer sku="900271">
       <model>Michelin X-Ice North 4 SUV 285/45 R21 113T + 315/40 R21 115T шип разноширокий комплект 4 шт (2+2)</model>
@@ -53776,7 +54631,7 @@
         <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>1129580</price>
+      <price>929740</price>
     </offer>
     <offer sku="900275">
       <model>Michelin X-Ice Snow 245/45 R20 103H + 285/40 R20 108H разноширокий комплект 4 шт (2+2)</model>
