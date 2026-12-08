@@ -4204,7 +4204,7 @@
         <availability available="yes" storeId="PP1" stockCount="2"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>175000</price>
+      <price>173000</price>
     </offer>
     <offer sku="207108">
       <model>Triangle TH202 EffeXSport 265/40 R22 106W XL</model>
