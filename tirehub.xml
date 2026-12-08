@@ -52117,7 +52117,7 @@
       <model>185/60R14 NordWay 2 82Q PW-5 Tunga б/к ОШЗ ПОД ШИП</model>
       <brand>TUNGA</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="1"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>16000</price>
