@@ -20167,7 +20167,7 @@
       <model>Nokian Hakka Black 2 SUV 275/50 R20 113W (4-5 лет)</model>
       <brand>nokian</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" preOrder="5" stockCount="2"/>
+        <availability available="no" storeId="PP1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
       <price>65991</price>
