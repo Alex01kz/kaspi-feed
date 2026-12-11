@@ -45,28 +45,30 @@ window.__runAll2=async function(from,to){
   const sleep=ms=>new Promise(r=>setTimeout(r,ms));
   const ads=JSON.parse(localStorage.getItem('__kads2')); const log=JSON.parse(localStorage.getItem('__klog2')||'{}');
   localStorage.setItem('__krun2',JSON.stringify({state:'running',at:Date.now()}));
-  let fr=document.getElementById('__kfr'); if(!fr){fr=document.createElement('iframe');fr.id='__kfr';fr.style.cssText='position:fixed;right:0;bottom:0;width:1200px;height:900px;opacity:0.01;pointer-events:none;z-index:-1';document.body.appendChild(fr);}
-  const load=u=>new Promise(res=>{fr.onload=()=>res();fr.src=u;});
+  let fr;
+  const fresh=async u=>{ const old=document.getElementById('__kfr'); if(old) old.remove(); fr=document.createElement('iframe'); fr.id='__kfr'; fr.style.cssText='position:fixed;right:0;bottom:0;width:1200px;height:900px;opacity:0.01;pointer-events:none;z-index:-1'; const p=new Promise(r=>fr.onload=r); fr.src=u; document.body.appendChild(fr); await p; await sleep(3000); };
+  const openNew=async()=>{ for(let t=0;t<3;t++){ await fresh('/a/new/?cat=spare.wheel.tire'); const doc=fr.contentDocument; for(let k=0;k<20&&!doc.querySelector('.v-select[name~="wheelWidth"]');k++) await sleep(500);
+      if(!doc.body.innerText.includes('Редактирование объявления')) return true;
+      const b=[...doc.querySelectorAll('button')].find(b=>/Сохранить изменения/.test(b.innerText)); if(!b) return false; b.click(); await sleep(6000); }
+    return false; };
   for(let i=from;i<Math.min(to,ads.length);i++){
     if(window.__kstop) break;
     if(log[i]&&log[i].ok) continue;
     const a=ads[i];
     try{
-      await load('/a/new/?cat=spare.wheel.tire'); await sleep(3000);
+      if(!await openNew()) throw new Error('EDITMODE');
       const doc=fr.contentDocument, win=fr.contentWindow;
-      for(let k=0;k<20&&!doc.querySelector('.v-select[name~="wheelWidth"]');k++) await sleep(500);
       await window.__fill2(doc,win,a);
-      const before=win.location.href;
       window.__submit2(doc);
-      let url=before; for(let k=0;k<40;k++){await sleep(500); try{url=fr.contentWindow.location.href}catch(e){} if(!url.includes('/a/new')) break;}
-      const ok=!url.includes('/a/new');
-      const id=(before.match(/advertId=(\d+)/)||url.match(/(\d{6,})/)||['',''])[1];
-      log[i]={ok,id,url:url.replace(location.origin,'').slice(0,80),t:a.title.slice(0,40)};
-      if(!ok){ const errs=[...fr.contentDocument.querySelectorAll('[class*=error]')].map(e=>e.innerText.trim()).filter(Boolean).slice(0,3); log[i].err=errs.join(' | ').slice(0,200); localStorage.setItem('__klog2',JSON.stringify(log)); localStorage.setItem('__krun2',JSON.stringify({state:'stopped-fail',i,at:Date.now()})); return 'FAIL '+i; }
+      let url=''; for(let k=0;k<40;k++){await sleep(500); try{url=fr.contentWindow.location.pathname}catch(e){} if(url&&!url.includes('/a/new')) break;}
+      const ok=url.includes('confirm-create');
+      log[i]={ok,url:url.slice(0,80),t:a.title.slice(0,40)};
+      if(!ok){ log[i].err=[...fr.contentDocument.querySelectorAll('[class*=rror]')].map(e=>e.innerText.trim()).filter(Boolean).slice(0,3).join(' | ').slice(0,200); localStorage.setItem('__klog2',JSON.stringify(log)); localStorage.setItem('__krun2',JSON.stringify({state:'stopped-fail',i,at:Date.now()})); return 'FAIL '+i; }
     }catch(e){ log[i]={ok:false,err:String(e).slice(0,200),t:a.title.slice(0,40)}; localStorage.setItem('__klog2',JSON.stringify(log)); localStorage.setItem('__krun2',JSON.stringify({state:'stopped-err',i,at:Date.now()})); return 'ERR '+i+' '+e; }
     localStorage.setItem('__klog2',JSON.stringify(log)); localStorage.setItem('__krun2',JSON.stringify({state:'running',i,at:Date.now()}));
-    await sleep(4000+Math.random()*3000);
+    await sleep(3000+Math.random()*3000);
   }
+  const old=document.getElementById('__kfr'); if(old) old.remove();
   localStorage.setItem('__krun2',JSON.stringify({state:'done',at:Date.now()}));
   return 'done';
 };
