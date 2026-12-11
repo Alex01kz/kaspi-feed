@@ -9,6 +9,7 @@ window.__fill2=async function(doc,win,a){
   const db=await new Promise((res,rej)=>{const q=indexedDB.open('kph',1);q.onsuccess=()=>res(q.result);q.onerror=rej});
   const blob=await new Promise(res=>{const t=db.transaction('p').objectStore('p').get(a.photo);t.onsuccess=()=>res(t.result)});
   if(!blob) throw new Error('no photo '+a.photo);
+  let up=blob; {const bm=await createImageBitmap(blob); const L=Math.max(bm.width,bm.height); if(L<800){const k=800/L; const cv=document.createElement('canvas'); cv.width=Math.round(bm.width*k); cv.height=Math.round(bm.height*k); const cx=cv.getContext('2d'); cx.fillStyle='#fff'; cx.fillRect(0,0,cv.width,cv.height); cx.imageSmoothingQuality='high'; cx.drawImage(bm,0,0,cv.width,cv.height); up=await new Promise(r=>cv.toBlob(r,'image/jpeg',0.92));}}
   const tx=[...doc.querySelectorAll('input[type=text]')];
   setv(tx[0],a.title);
   const sr=[...doc.querySelectorAll('input[name=seasonality]')].find(i=>lab(i)===a.season); if(!sr) throw new Error('season'); sr.click();
@@ -30,7 +31,7 @@ window.__fill2=async function(doc,win,a){
   await sleep(300);
   const p1=cbBy('556 55 51'), p2=cbBy('555 79 95');
   if(!p1.checked) p1.click(); await sleep(100); if(p2&&p2.checked) p2.click();
-  const inp=doc.querySelector('input[type=file]'); const dt=new win.DataTransfer(); dt.items.add(new win.File([blob],'tire.jpg',{type:'image/jpeg'})); inp.files=dt.files; inp.dispatchEvent(new win.Event('change',{bubbles:true}));
+  const inp=doc.querySelector('input[type=file]'); const dt=new win.DataTransfer(); dt.items.add(new win.File([up],'tire.jpg',{type:'image/jpeg'})); inp.files=dt.files; inp.dispatchEvent(new win.Event('change',{bubbles:true}));
   doc.querySelectorAll('.v-select').forEach(v=>{v.__vue__.open=false;});
   for(let k=0;k<40;k++){await sleep(500); if(k>=4&&doc.body.innerText.split('Главное фото').length===2) break;}
   const r=n=>[...doc.querySelectorAll('input[name='+n+']')].map(x=>x.checked?1:0).join('');
