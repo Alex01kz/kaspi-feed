@@ -65143,7 +65143,7 @@
         <availability available="yes" storeId="PP1" stockCount="1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>180</price>
+      <price>149</price>
     </offer>
     <offer sku="CASEIP15CLR">
       <model>Чехол для iPhone 15 прозрачный силиконовый с защитой камеры</model>
@@ -65161,7 +65161,7 @@
         <availability available="yes" storeId="PP1" stockCount="1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>180</price>
+      <price>89</price>
     </offer>
     <offer sku="CASEIP18PMSILBRG">
       <model>Силиконовый чехол для iPhone 18 Pro Max бордовый</model>
@@ -65170,7 +65170,7 @@
         <availability available="yes" storeId="PP1" stockCount="1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>563</price>
+      <price>327</price>
     </offer>
     <offer sku="CASEIP18PMSILBLU">
       <model>Силиконовый чехол для iPhone 18 Pro Max голубой</model>
@@ -65179,7 +65179,7 @@
         <availability available="yes" storeId="PP1" stockCount="1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>563</price>
+      <price>397</price>
     </offer>
     <offer sku="CASEIP18PSILBRG">
       <model>Силиконовый чехол для iPhone 18 Pro бордовый</model>
@@ -65197,7 +65197,7 @@
         <availability available="yes" storeId="PP1" stockCount="1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>525</price>
+      <price>500</price>
     </offer>
   </offers>
 </kaspi_catalog>
