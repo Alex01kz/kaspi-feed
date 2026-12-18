@@ -65152,7 +65152,7 @@
         <availability available="yes" storeId="PP1" stockCount="1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>49</price>
+      <price>180</price>
     </offer>
     <offer sku="CASEIP15CLR">
       <model>Чехол для iPhone 15 прозрачный силиконовый с защитой камеры</model>
@@ -65161,7 +65161,7 @@
         <availability available="yes" storeId="PP1" stockCount="1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>180</price>
+      <price>79</price>
     </offer>
     <offer sku="CASEIP14CLR">
       <model>Чехол для iPhone 14 прозрачный силиконовый с защитой камеры</model>
@@ -65206,7 +65206,7 @@
         <availability available="yes" storeId="PP1" stockCount="1"/>
         <availability available="no" storeId="PP2"/>
       </availabilities>
-      <price>258</price>
+      <price>249</price>
     </offer>
     <offer sku="CASEIP17PMSILGRY">
       <model>Силиконовый чехол для iPhone 17 Pro Max серо-бежевый</model>
